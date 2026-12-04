@@ -13,10 +13,20 @@
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
       <a class="brand" href="#home">TM<span>.</span></a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+
       <div id="nav-links" class="nav-links">
-        <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a>
-        <a href="#education">Education</a><a href="#research">Research</a><a href="#contact" class="nav-contact">Contact</a>
+        <a href="#about" data-section="about">About</a>
+        <a href="#experience" data-section="experience">Experience</a>
+        <a href="#skills" data-section="skills">Skills</a>
+        <a href="#education" data-section="education">Education</a>
+        <a href="#research" data-section="research">Research</a>
+        <a href="#contact" data-section="contact">Contact</a>
       </div>
     </nav>
   </header>
